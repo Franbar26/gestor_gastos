@@ -1,0 +1,22 @@
+﻿@import "tailwindcss";
+
+:root {
+  --bg: #f6f8f7;
+  --card: #ffffff;
+  --ink: #1f2a2e;
+  --muted: #6b7c85;
+  --brand: #2f7d66;
+  --brand-dark: #24644f;
+  --danger: #dc5a5a;
+  --line: #e6ecea;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: "Nunito", "Segoe UI", system-ui, -apple-system, sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  min-width: 320px;
+}
+#root { min-height: 100vh; }
